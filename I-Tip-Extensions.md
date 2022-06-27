@@ -54,12 +54,12 @@ It is advised that you will do this at least three times per day. This will aid 
 Conclusion
 I tip extensions give length, volume and thickness to hair, much like any other extensions. It is more difficult to maintain and install than other kinds of. We hope this helps you to understand the advantages and disadvantages of <a href="https://www.kmxtend.com/products/i-tip-keratin-hair-extensions">I tip extensions</a> . They provide more benefits than other types. An I tip hair extension is a great choice for those with short or thin hair. If you're bored of your hair and want to add an extension, it's more effective than waiting months for it to grow back. If you want to alter your hair every often, temporary hair extensions are fine while permanent hair extensions work best when you intend to use them for an extended duration of time.
 
-<ahref="https://www.google.com/url?sa=t&url=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions">I tip extensions</a>
-<ahref="https://www.google.com/url?sa=t&url=https%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
-<ahref="https://maps.google.com/url?q=https%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
-<ahref="https://maps.google.com/url?q=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
-<ahref="https://plus.google.com/url?q=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
-<ahref="https://plus.google.com/url?q=https%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
-<ahref="https://cse.google.com/url?q=http%3A%2F%2Fwww.kmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
-<ahref="https://posts.google.com/url?q=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
+<a href="https://www.google.com/url?sa=t&url=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions">I tip extensions</a>
+<a href="https://www.google.com/url?sa=t&url=https%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
+<a href="https://maps.google.com/url?q=https%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
+<a href="https://maps.google.com/url?q=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
+<a href="https://plus.google.com/url?q=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
+<a href="https://plus.google.com/url?q=https%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
+<a href="https://cse.google.com/url?q=http%3A%2F%2Fwww.kmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
+<a href="https://posts.google.com/url?q=http%3A%2F%2Fkmxtend.com/products/i-tip-keratin-hair-extensions%2F">I tip extensions</a>
 
